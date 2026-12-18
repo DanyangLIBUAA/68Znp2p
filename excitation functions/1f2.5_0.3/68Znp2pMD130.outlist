@@ -1,0 +1,78 @@
+     *****************************************************************
+     *****                                                       *****
+     *****                 program pikoe ver.1.0                 *****
+     *****                                                       *****
+     *****************************************************************
+
+
+   =============================================================
+        reaction:     1p  +  68Zn     at   130MeV/nucleon
+
+        particle 1:  1p   particle 2:  1p   particle B: 67Cu
+   =============================================================
+
+     user's comment:
+          68Zn(p,2p)67Cu_gs@130MeV DWIA MD                  
+
+   -- general inputs --
+        limfs ions ifrm imir ical        : 1000    0    2    0    1
+        zp ap za aa                      :      1.00   1.00782     30.00  68.00000
+        ikin elab ictrein                :    1 130.00000    0
+        ish ebind zsp asp betasp ictrm   :    1  11.11000      1.00   1.00782   0.85000    1
+        fj  fl sfac  nod kibbs           :      2.50      3.00      0.30    0    0
+
+        -vce- Bohr-Mottelson
+            v0ce rc ictrc a0c rcl ictrcl : not-fixed   1.27000    1   0.67000   1.27000    1
+        -vls- Bohr-Mottelson
+            v0ls rs ictrs as             : default     1.27000    1   0.67000
+
+        lmax0 lmax1 lmax2                :   90   90   90
+        ivar iex fkncut ixunt kunt       :    9    0   2.00000    1    1
+
+        ivkbaz kbazmin kbazmax dkba      :    1  -2.00000   2.00000   0.05000
+        ivkbab kbabmin kbabnax dkba      :    1   0.00000   2.00000   0.05000
+
+        kib: tbl out tmd  lg  px  tr  tl :   10    6    0   14   15   16   17
+        ielm kibelm ionsh kinelm ielmedg :    3   11    1    0    1
+        rmax  dr                         :  15.00000   0.10000
+        ng   for  r(b)  th  ph  k1  ph1  :   30   30   40   15   15
+
+        ipot0 facv0 facw0 facvs0 facws0  :   12   1.00000   1.00000   1.00000   1.00000
+              beta0 ims0  iedg0          :       -0.85000    0    1
+        ipot1 facv1 facw1 facvs1 facws1  :   13   1.00000   1.00000   1.00000   1.00000
+              beta1 ims1  iedg1          :       -0.85000    0    1
+        ipot2 facv2 facw2 facvs2 facws2  :   13   1.00000   1.00000   1.00000   1.00000
+              beta2 ims2  iedg2          :       -0.85000    0    1
+
+
+   -- changes from the input (distortion/spin) --
+        IELM=3: Spin-orbit potential of distorted waves are neglected
+            -> All facvs = facws = 0.
+
+        All facvs and facws are zero
+            -> The spin degree of freedom is neglected.
+
+
+   -- bound-state calculation outputs --
+        binding energy               :  11.11000
+        central potential depth      :  61.88059
+        spin-orbit potential depth   :   9.73717
+
+   -- initial-channel kinematics outputs --
+        e0l t0l  fk0l                :    938.78      0.00   0.00000
+        eal tal  fkal                :  72181.60   8840.00 175.40682
+        e0  t0   fk0  fk0z           :   1065.75    126.97   2.55660  -2.55660
+        ea  ta   fka  fkaz           :  63343.61      2.01   2.55660   2.55660
+        e0v t0p  fk0v                :   1069.80    131.02   2.59970
+        eav tap  fkav                :  63341.60      0.00   0.00000
+
+   -- Lorentz factors  --
+        betgl  gamgl  (g <-- l)      :  0.473363211547E+00  0.113524472421E+01
+        betvl  gamvl  (v <-- l)      :  0.479519702433E+00  0.113956073435E+01
+        betvg  gamvg  (v <-- g)      :  0.796427844923E-02  0.100003171637E+01
+
+   -- integrated cross section --
+              322.49 ub
+      (cf. NN total cross section:  24.44 mb)
+
+                                              >>> calculation completed ( 32969.863 sec)
