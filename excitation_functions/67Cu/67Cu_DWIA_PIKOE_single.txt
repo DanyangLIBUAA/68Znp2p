@@ -1,3 +1,4 @@
+Readme: Readme: Single-particle cross sections (mb) for 68Zn(p,2p)67Cu final states (2p1.5, 2p0.5, 1f3.5, 1f2.5) with unit spectroscopic factor (SF = 1); numbers after '-' denote the corresponding separation/binding energy (MeV).
 E(MeV)   1f3.5-15.45      1f3.5-18.58        2p1.5-9.98       2p0.5-11.15      1f3.5-11.65       1f3.5-12.32      1f2.5-11.11    
 110         1.017740          0.914940          1.543058          1.350115          1.175867          1.144787          0.976900          
 120         1.100970          0.990420          1.616247          1.417846          1.261589          1.230606          1.034133          
